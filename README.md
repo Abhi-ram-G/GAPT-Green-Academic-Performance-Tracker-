@@ -15,6 +15,13 @@ View your app in AI Studio: https://ai.studio/apps/drive/1x_K8ZB-UCvqORTREQcoGo7
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+   `npm install -D tailwindcss @tailwindcss/postcss autoprefixer postcss`
+   `npm install -D vite typescript @vitejs/plugin-react @types/react @types/react-dom`
+   `npm install react react-dom react-router-dom recharts @google/genai`
+
+   `npm install react react-dom react-router-dom recharts @google/genai && npm install -D vite @vitejs/plugin-react typescript tailwindcss postcss autoprefixer @types/react @types/react-dom`
+
+   `npx tailwindcss init -p`
+2. Set the `VITE_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
